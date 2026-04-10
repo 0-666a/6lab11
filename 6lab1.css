@@ -1,0 +1,193 @@
+.nav {
+    /* панель горизонтального меню */
+    background: linear-gradient(to bottom, #E1EFFD, #A8D5F4);
+    /* градиентное 
+закрашивание сверху вниз */
+    border-radius: 4px;
+    /* загругляем углы панели */
+    height: 50px;
+    /* высота панели (необходимо задавать, так как панель является обычным блоком) */
+    padding-top: 0.1px;
+    box-shadow: 5px 3px rgb(165, 165, 165);
+}
+
+.nav .pt {
+    /* пункты основного меню (используется контекстный селектор) дейстувует на элементы класса .pt вложенные в элементы с классом /nav */
+    background: linear-gradient(to bottom, #e3e3e3, rgb(239, 239, 239));
+    text-decoration: none;
+    /* убираем подчеркивание */
+    font-size: 20px;
+    text-align: center;
+    display: block;
+    /* отображаем пункты меню блоками */
+    float: left;
+    /* делаем блоки плавающими */
+    border-style: solid;
+    border-width: 0 0.5px 0 0;
+    border-radius: 4px;
+    padding: 13px 35px;
+    margin: 0 1px;
+    color: black;
+    text-transform: uppercase;
+    /* текст в кнопках верхним регистром  */
+    font-weight: 700;
+}
+
+.nav .pt:hover {
+    /* меняем фон кнопки при наведении */
+    background: linear-gradient(to bottom, rgb(204, 204, 204), rgb(145, 145, 145));
+}
+
+.nav div {
+    /* блоки содержащие выпадающие окна оборачиваем в отедельный блочный элемент */
+    font-size: 20px;
+    text-align: center;
+    display: block;
+    float: left;
+    position: relative;
+    /* необходимо для корректной работы выпадающих блоков (чтобы вложенный выпадающий блок .drop (position:absolute) позиционировался относительно этого элемента) */
+    z-index: 1;
+}
+
+.nav div .drop {
+    /* блок для вложенных пунктов меню */
+    position: absolute;
+    /* вынимаем из нормального потока, чтобы отображать поверх другого контента при  необходимости */
+    display: none;
+    top: 100%;
+    /* смещаем относительно верхней стороны на 100 %, т.е. на всю высоту*/
+    left: 0%;
+}
+
+.drop_item {
+    /* оформление вложенных пунктов меню в блоке .nav div .drop*/
+    text-decoration: none;
+    display: block;
+    background: linear-gradient(to bottom, #e3e3e3, rgb(239, 239, 239));
+    color: black;
+    border-style: solid;
+    border-width: 0 0.5px 0 0;
+    border-radius: 4px;
+    padding: 13px 35px;
+}
+
+.drop_item:hover {
+    /* изменение цвета вложенного меню при наведении */
+    background: linear-gradient(to bottom, rgb(204, 204, 204), rgb(145, 145, 145));
+}
+
+.nav div:hover div {
+    /* отображаем выпадающий блок при наведении */
+    display: block;
+}
+
+.header {
+    margin: 10px 0px 10px 0;
+    font-size: 30px;
+    text-align: center;
+    font-weight: 700;
+    color: rgb(255, 0, 0);
+    font-style: italic;
+    background: linear-gradient(to right, #E1EFFD, #A8D5F4);
+}
+
+.content {
+    margin: 10px 10px 10px 0;
+    font-size: 20px;
+    text-align: center;
+    padding: 20px;
+    background: linear-gradient(to bottom, #E1EFFD, #A8D5F4);
+    border-radius: 4px;
+    box-shadow: 5px 3px rgb(165, 165, 165);
+    float: left;
+    width: 15%;
+}
+
+.content2 {
+    margin: 10px 0px 10px 10px;
+    font-size: 20px;
+    text-align: center;
+    padding: 20px;
+    background: linear-gradient(to bottom, #E1EFFD, #A8D5F4);
+    border-radius: 4px;
+    box-shadow: 5px 3px rgb(165, 165, 165);
+    float: right;
+    width: 15%;
+}
+
+.content3 {
+    margin: 10px 0px 10px 10px;
+    font-size: 20px;
+    text-align: center;
+    padding: 20px;
+    background: linear-gradient(to bottom, #E1EFFD, #A8D5F4);
+    border-radius: 4px;
+    box-shadow: 5px 3px rgb(165, 165, 165);
+    overflow: hidden;
+}
+
+.zag{
+    background-color: #87C9F5;
+    font-weight: bold;
+    border-radius: 10px;
+    margin: 2 2 2 2;
+    text-align: center;
+}
+
+.con{
+    margin: 5px 5px 5px 5px;
+    font-size: 20px;
+    text-align: justify;
+    padding: 5px;
+    background: #E1EFFD;
+    border-radius: 4px;
+    box-shadow: 5px 3px rgb(165, 165, 165);
+}
+
+.con2{
+    margin: 5px 5px 5px 5px;
+    padding: 10px;
+    background: #FEFEFE;
+    border-radius: 2px;
+    box-shadow: 5px 3px 10px rgb(165, 165, 165);
+    height: min-content;
+    width: min-content;
+    float: left;
+}
+
+img{
+    height: 200px;
+    width: 200px;
+    box-shadow: 0px 3px 10px rgb(165, 165, 165);
+}
+
+.con2 div {
+    /* блоки содержащие выпадающие окна оборачиваем в отедельный блочный элемент */
+    text-align: center;
+    display: block;
+    position: relative;
+}
+
+.con2 div .drop2 {
+    /* блок для вложенных пунктов меню */
+    position:absolute;
+    /* вынимаем из нормального потока, чтобы отображать поверх другого контента при  необходимости */
+    display: none;
+    bottom:0%;
+    width: 200px;
+}
+
+.drop_item2 {
+    /* оформление вложенных пунктов меню в блоке .nav div .drop*/
+    text-decoration: none;
+    display: block;
+    background: rgba(0, 0, 0, 0.174);
+    color: white;
+    padding: 10px 10px;
+    font-size: 25;
+}
+
+.con2 div:hover div {
+    /* отображаем выпадающий блок при наведении */
+    display: block;
+}
